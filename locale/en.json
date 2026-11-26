@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session file importer",
+    "description": "Use the button beside New session to import a DSH JSONL, JSON, or session-log ZIP as a new session with its history. ZIP import restores the main session and available attachments; subagent logs are not imported, and standalone JSONL/JSON files contain no attachment bytes. Closing the dialog while importing only stops waiting; a session the Host already created remains in the workspace. The session_import tool provides the same operation. Disabling the plugin keeps imported sessions."
+  }
+}

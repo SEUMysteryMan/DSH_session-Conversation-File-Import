@@ -1,0 +1,4 @@
+- insert:
+    - id: session-file-importer
+      name: '@local/session-file-importer'
+      config: {}
